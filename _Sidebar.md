@@ -1,5 +1,7 @@
 ## Project
-* [Description](https://github.com/dmtr13/BB2491/wiki/Home)
+* [Description](https://github.com/dmtr13/BB2491/wiki/Home)  
+* [Scripts](https://github.com/dmtr13/BB2491/tree/master/bin)  
+* [Sample Results](https://github.com/dmtr13/BB2491/tree/master/sample)  
 
 ## 2017
 ### December  
