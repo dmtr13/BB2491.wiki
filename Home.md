@@ -1,6 +1,5 @@
 BB2490/**BB2491** [HT17] - Analysis of Data from High-throughput Molecular Biology Experiments
-## Working Title: Investigation of Difference in Transcription Data of Liver
-Biopsies from Normal, Steatosis, NASH and HCC patient
+## Working Title: Investigation of Difference in Transcription Data of Liver Biopsies from Normal, Steatosis, NASH and HCC patient
 ### Project Description
 Steatosis is a condition identified by liver enlargement and accumulation of
 lipids (in > 5% of hepatocytes), mostly without inflammation in the liver.
