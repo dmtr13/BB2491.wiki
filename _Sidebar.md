@@ -5,6 +5,7 @@
 
 ## 2017
 ### December  
+* [2017.12.19](https://github.com/dmtr13/BB2491/wiki/2017.12.19)  
 * [2017.12.16](https://github.com/dmtr13/BB2491/wiki/2017.12.16)
 * [2017.12.14](https://github.com/dmtr13/BB2491/wiki/2017.12.14)
 * [2017.12.13](https://github.com/dmtr13/BB2491/wiki/2017.12.13)
