@@ -5,7 +5,8 @@
 
 ## 2018  
 ### January  
-* [2018.01.11-14](https://github.com/dmtr13/BB2491/wiki/2018.01.11-14) 
+* [2018.01.15](https://github.com/dmtr13/BB2491/wiki/2018.01.15)  
+* [2018.01.11-14](https://github.com/dmtr13/BB2491/wiki/2018.01.11-14)
 
 ## 2017  
 ### December  
