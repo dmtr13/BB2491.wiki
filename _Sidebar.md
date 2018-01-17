@@ -2,6 +2,8 @@
 * [Description](https://github.com/dmtr13/BB2491/wiki/Home)  
 * [Scripts](https://github.com/dmtr13/BB2491/tree/master/bin)  
 * [Sample Results](https://github.com/dmtr13/BB2491/tree/master/sample)  
+* [Poster^](https://kth.instructure.com/groups/27329/files/711000/)  
+*<sup>^Requires Canvas access</sup>*
 
 ## 2018  
 ### January  
